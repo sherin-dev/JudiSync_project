@@ -1,0 +1,5 @@
+Step 1: Download ollama
+
+https://ollama.com/download
+
+Step 2: C:\Users\anoop>ollama pull mistral
